@@ -1,0 +1,1 @@
+# Pterodactyl-Panel-Panel-Wings-on-a-fresh-Ubuntu-22.04-VPS
